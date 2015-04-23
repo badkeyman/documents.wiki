@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+![](http://www.twitlogo.com/c/07cf98fb6a2df982826d554bb6e44e5d.png)
