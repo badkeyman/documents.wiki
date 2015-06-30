@@ -1,6 +1,6 @@
 # OS X 셋팅하기
 
-##  개발 app
+### 1.개발 app
 - XCODE
 - 인텔리제이 14
 	- source path : ~/workspace/intelliJ
@@ -39,7 +39,7 @@
 - shell
 	- http://ohmyz.sh/     
 
-## 업무 app (문서편집, 기타 ...)
+### 2.업무 app (문서편집, 기타 ...)
 - 에버노트
 - VS Code
 	- https://www.visualstudio.com/products/code-vs
