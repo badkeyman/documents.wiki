@@ -1,45 +1,58 @@
 # OS X 셋팅하기
 
-## 1.단축키
-- https://support.apple.com/ko-kr/HT201236
-- https://support.apple.com/en-us/HT201236
+##  개발 app
+- XCODE
+- 인텔리제이 14
+	- source path : ~/workspace/intelliJ
+	- source code 는 백업해 둔 디렉토리를 통으로 복사하면 된다.
+	- 프로젝트 설정은 ... 새로 작성하도록 -_-;
+	- ${USER} 계정 ID 로 설정된어 있는데 idea.vmoptions 을 수정하면 된다.
+	- http://stackoverflow.com/questions/19618669/intellij-idea-override-user
+- 소스트리
+- JAVA SDK 설치
+	- http://www.oracle.com/technetwork/java/archive-139210.html
+	- http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html
+	- 헐 대박 OX 에서는 java 6을 정식 지원하지 않는다.
+	- https://developer.apple.com/downloads/ 여기가면 있을법 한데, 가입을 아직 못했다.
+	- 우선 JDK 8 설치 : http://docs.oracle.com/javase/8/ 
+	- OS X JDK 변경하기 : http://www.jpstory.net/2014/10/switching-jdk-on-mac-osx/
+	- OS X JDK 1.6 : https://support.apple.com/kb/DL1572?locale=ko_KR&viewlocale=en_US
+- 패키지 매니저
+	- http://mcreative.tistory.com/171
+	- http://brew.sh/index_ko.html
+- Go2Shell
+	- http://macnews.tistory.com/1216
+- Fiddler
+	- http://fiddler.wikidot.com/mono :
+	- 현재 alpha 버전 (Mono Framework  설치 해야 함)
+	- http://www.mono-project.com
+	- mono uninstall
+		- http://www.mono-project.com/docs/about-mono/supported-platforms/osx/
+- Iterm2
+	- https://www.iterm2.com
+	- 터미널 스플릿으로 열기 
+ 		- 세로로 나누기(cmd + shift + D)
+ 		- 가로로 나누기 (cmd + D)
+		- 동시에 입력하기(Broadcast Input; cmd + shift + i)
+		- profile 설정하기 (gateway)
+		- save window arrangement (화면분할 저장)
+- shell
+	- http://ohmyz.sh/     
 
-### Common
-응용 프로그램간 전환
-- Command + Tab
-
-동일 프로그램간 전환
-- Command + ~(`)
-
-**잠자기**
-- Command + option + F12 오른쪽에 위치한 버튼(?)
-
-### Finder
-화면 상단 바에서 finder 메뉴가 보이면 이것은 foreground로 finder 가 실행 중임을 의미한다.<br>
-이 상태에서 command + n 을 하면 새로운 finder를 오픈 할 수 있다.
-
-**상위 디렉토리 들어가기**
-- Commnad + 방향키
-
-**하위 디렉토리 들어가기**
-- Commnad + 방향키 
-- Command + O
-
-**스크롤**
-
-key             |  function
---------------  | --------------------------------------------
-Fn–Up Arrow     |  Page Up: Scroll up one page
-Fn–Down Arrow   |  Page Down: Scroll down one page
-Fn–Left Arrow   |  Home: Scroll to the beginning of a document
-Fn–Right Arrow  |  End: Scroll to the end of a document
-
-**뒤로 가기 / 앞으로 가기**
-- Command + [
-- Command + ]
-
-**홈디렉토리 가기**
-- Commnad + Shift + H
-
-**도큐먼트 가기**
-- Commnad + Shift + D
+## 업무 app (문서편집, 기타 ...)
+- 에버노트
+- VS Code
+	- https://www.visualstudio.com/products/code-vs
+	- Diff 도 지원
+	- 깃 + 마크다운 + 디버거가 기본통합
+- Sublime text
+- Line
+- XMind
+- 안드로이드 파일 전송
+	- https://www.android.com/filetransfer/#tips
+- 브라우저
+	- 파이어폭스는 업무용으로 사용한다.
+	- 크롬은 개발용으로 사용한다.
+	- 사파리는 개인용으로 사용한다.
+	- 주소창 바로가기 : Command + L 
+	- 파폭 북마크 모음 보기 : Command + B
