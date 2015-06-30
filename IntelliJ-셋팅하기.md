@@ -1,6 +1,6 @@
 # IntelliJ 셋팅하기
 
-## 1.settings
+### 1.settings
 - 기본설정
 	- heap 메모리 설정
 	- default settings 로 할 수 있는건 하고 안되는건 setttings 로 설정
@@ -55,6 +55,6 @@
 	- JRebel
 		- Web Application Hot Deploy
 
-## 2.build
+### 2.build
 
-## 3.deploy
+### 3.deploy
