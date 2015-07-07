@@ -6,6 +6,14 @@
 - 댓글 : Disqus
 - google analytics : 가능한가?
 
+front-matter
+- layout
+- title
+- date
+- categories
+- tag
+- author
+
 ### References
 1. [난 10년된 워드프레스에서 Jekyll로 마이그레이션](http://ilmol.com/2015/01/워드프레스에서%20Jekyll로%20마이그레이션.html)
 2. [Jekyll,Git 을 몰라도 무료 Github Pages 즐기기](http://ilmol.com/2015/01/Jekyll,Git%20을%20몰라도%20무료%20Github%20Pages%20즐기기.html)
