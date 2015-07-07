@@ -1,0 +1,72 @@
+# Jekyll로 Github Pages 사용하기
+문서(참조링크)를 작성해주신 분께 감사하며 ...
+
+### 1.Jekyll 설치
+[난 10년된 워드프레스에서 Jekyll로 마이그레이션](http://ilmol.com/2015/01/워드프레스에서%20Jekyll로%20마이그레이션.html)
+
+이거 보고 따라하면 끝 ~
+> 여기에서는 footnotes(각주)가 안먹힌다. 흠...
+
+
+### 2.테마 설치
+https://github.com/poole/lanyon
+
+여러 테마중에 제일 좋아보여서 lanyon 테마 선택!
+
+- http://jekyllthemes.org
+
+### 3.마크다운 엔진 변경
+GFM 스럽게 쓰고 싶다면 이렇게 하자.
+
+_config.yml
+```
+# Build settings
+markdown: redcarpet
+markdown_ext:  markdown,mkdown,mkdn,mkd,md
+
+redcarpet:
+  extensions: ["footnotes", "smart", "tables", "autolink", "strikethrough", "space_after_headers", "with_toc_data", "fenced_code_blocks"]
+```
+
+
+### 4.댓글
+- Disqus
+- https://help.disqus.com/customer/portal/articles/472138-jekyll-installation-instructions
+
+
+### 5.페이지네이션
+### 6.카테고리
+### 7.태그
+### 8.기타
+- google analytics 가능한가?
+- 검색
+
+---
+### 1.post 작성하기
+front-matter
+```
+---
+layout: post
+title: 두번째
+comments: true
+---
+```
+
+### 2.page 작성하기
+front-matter
+```
+---
+layout: page
+title: About
+---
+```
+
+---
+### References
+1. [난 10년된 워드프레스에서 Jekyll로 마이그레이션](http://ilmol.com/2015/01/워드프레스에서%20Jekyll로%20마이그레이션.html)
+2. [Jekyll,Git 을 몰라도 무료 Github Pages 즐기기](http://ilmol.com/2015/01/Jekyll,Git%20을%20몰라도%20무료%20Github%20Pages%20즐기기.html)
+3. [정적 웹사이트 생성기의 역습](http://blog.nacyot.com/articles/2014-01-15-static-site-generator/)
+4. [정적 블로그 구축하기](http://static-blog-sample.libsora.so/posts/static-blog-sample/)
+5. [jekyllrb-ko](http://jekyllrb-ko.github.io/docs/usage/)
+6. [지킬 블로그에 페이지네이션과 태그 등 추가](https://nolboo.github.io/blog/2014/01/09/upgrade-jekyll-github-blog/)
+7. [깃허브 페이지에 지킬 사이트 호스팅](http://jekyllis.com/tip/using-jekyll-with-github-pages/)
