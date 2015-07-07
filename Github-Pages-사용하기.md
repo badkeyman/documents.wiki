@@ -29,3 +29,4 @@ front-matter
 4. [정적 블로그 구축하기](http://static-blog-sample.libsora.so/posts/static-blog-sample/)
 5. [jekyllrb-ko](http://jekyllrb-ko.github.io/docs/usage/)
 6. [지킬 블로그에 페이지네이션과 태그 등 추가](https://nolboo.github.io/blog/2014/01/09/upgrade-jekyll-github-blog/)
+7. [깃허브 페이지에 지킬 사이트 호스팅](http://jekyllis.com/tip/using-jekyll-with-github-pages/)
