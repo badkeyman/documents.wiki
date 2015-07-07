@@ -5,6 +5,9 @@
 - 테마 : http://jekyllthemes.org
 - 댓글 : Disqus
 - google analytics : 가능한가?
+- 페이지네이션
+- 태그
+- 카테고리
 
 front-matter
 - layout
