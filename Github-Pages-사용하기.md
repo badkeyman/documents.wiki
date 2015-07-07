@@ -1,6 +1,7 @@
 # Github Pages 사용하기
 문서를 작성해주신 분께 감사하며, 그냥 아래 블로그 보고 따라하면 된다.
 
+- markdown : kramdown / redcarpet (GMS extension 사용을 추천한다고 하는데 뭔지 모름)
 - 테마 : ?
 - 댓글 : Disqus
 - google analytics : 가능한가?
