@@ -67,6 +67,20 @@ title: About
 ---
 ```
 
+
+### 3. markdown syntax
+- https://help.github.com/articles/github-flavored-markdown/
+- https://help.github.com/articles/markdown-basics/
+- http://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/
+
+각주(footnotes)
+```
+각주 [^1] 는 이렇게 만든다.
+
+[^1]: 각주다.
+각주는 문서의 가장 밑에 원래 읽던 곳으로 돌아갈 수 있는 링크와 함께 추가된다.
+```
+
 ---
 ### References
 1. [난 10년된 워드프레스에서 Jekyll로 마이그레이션](http://ilmol.com/2015/01/워드프레스에서%20Jekyll로%20마이그레이션.html)
