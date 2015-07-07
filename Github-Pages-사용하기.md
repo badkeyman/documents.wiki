@@ -18,8 +18,9 @@ front-matter
 - author
 
 ***
-1. https://github.com/poole/lanyon#themes 테마 설치
+#### 1. https://github.com/poole/lanyon 테마 설치하기
 
+#### ?. 글(post) 작성하기
 
 ### References
 1. [난 10년된 워드프레스에서 Jekyll로 마이그레이션](http://ilmol.com/2015/01/워드프레스에서%20Jekyll로%20마이그레이션.html)
