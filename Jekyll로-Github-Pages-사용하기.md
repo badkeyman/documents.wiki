@@ -28,6 +28,8 @@ redcarpet:
   extensions: ["footnotes", "smart", "tables", "autolink", "strikethrough", "space_after_headers", "with_toc_data", "fenced_code_blocks"]
 ```
 
+- http://jekyllrb-ko.github.io/docs/configuration/
+- http://ajoz.github.io/2014/06/29/i-want-my-github-flavored-markdown/
 
 ### 4.댓글
 - Disqus
@@ -40,6 +42,10 @@ redcarpet:
 ### 8.기타
 - google analytics 가능한가?
 - 검색
+- 파비콘 변경
+- 라이선스 문구(알고 쓰자)
+- 레이아웃 기획(뭐가 필요한지 몰라)
+- 운영기획?
 
 ---
 ### 1.post 작성하기
