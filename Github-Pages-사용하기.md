@@ -1,0 +1,8 @@
+# Github Pages 사용하기
+문서를 작성해주신 분께 감사하며, 그냥 아래 블로그 보고 따라하면 된다.
+
+### References
+1. [난 10년된 워드프레스에서 Jekyll로 마이그레이션](http://ilmol.com/2015/01/워드프레스에서%20Jekyll로%20마이그레이션.html)
+2. [Jekyll,Git 을 몰라도 무료 Github Pages 즐기기](http://ilmol.com/2015/01/Jekyll,Git%20을%20몰라도%20무료%20Github%20Pages%20즐기기.html)
+3. [정적 웹사이트 생성기의 역습](http://blog.nacyot.com/articles/2014-01-15-static-site-generator/)
+4. [정적 블로그 구축하기](http://static-blog-sample.libsora.so/posts/static-blog-sample/)
