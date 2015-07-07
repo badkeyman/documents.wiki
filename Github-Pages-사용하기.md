@@ -4,6 +4,7 @@
 - markdown : kramdown / redcarpet (GMS extension 사용을 추천한다고 하는데 뭔지 모름)
 - 테마 : http://jekyllthemes.org
 - 댓글 : Disqus
+https://help.disqus.com/customer/portal/articles/472138-jekyll-installation-instructions
 - google analytics : 가능한가?
 - 페이지네이션
 - 태그
