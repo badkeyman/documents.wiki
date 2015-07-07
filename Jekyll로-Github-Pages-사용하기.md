@@ -12,6 +12,7 @@
 https://github.com/poole/lanyon
 
 여러 테마중에 제일 좋아보여서 lanyon 테마 선택!
+이 테마를 입맛대로 한땀한땀 깍아서 만들 예정!
 
 - http://jekyllthemes.org
 
