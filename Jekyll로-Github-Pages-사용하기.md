@@ -102,3 +102,4 @@ HTML에서와 같이 마크다운(Markdown)에서도, 에디터상에서 엔터�
 6. [지킬 블로그에 페이지네이션과 태그 등 추가](https://nolboo.github.io/blog/2014/01/09/upgrade-jekyll-github-blog/)
 7. [깃허브 페이지에 지킬 사이트 호스팅](http://jekyllis.com/tip/using-jekyll-with-github-pages/)
 8. [Jekyll, 즐겁게 사용하기](http://jekyllis.com/environment/enjoy-jekylling/)
+9. [Jekyll 기반 GitHub Pages 라이브러리 업그레이드](http://blog.saltfactory.net/jekyll/upgrad-github-pages-dependencies-in-jekyll.html)
