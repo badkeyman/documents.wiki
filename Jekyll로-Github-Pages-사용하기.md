@@ -151,7 +151,11 @@ HTML에서와 같이 마크다운(Markdown)에서도, 에디터상에서 엔터�
 ```
 ---
 ### 이슈
-소스 경로에 한글을 입력하지마라
+건너지 말아야할 강을 건널수가 있으니, 소스 경로에 한글을 입력하지마라 !  
+~~/Users/naver/Documents/내 문서/_github_/badkeyman.github.io~~
+```
+/Users/naver/Documents/_github_/badkeyman.github.io
+```
 
 ---
 ### References
