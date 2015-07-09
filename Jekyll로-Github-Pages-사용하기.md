@@ -39,7 +39,64 @@ redcarpet:
 
 ### 5.페이지네이션
 ### 6.카테고리
+front-matter
+```
+---
+layout: post
+title: 첫번째
+category: categoryName
+tags: [mark2html, node, markdown]
+comments: true
+---
+```
+
+view 로 노출하기
+variable 에 대한 정확한 문서를 찾을 수 없어서, 스택오버플로우 솔루션을 그대로 가져와서 사용함
+``` html
+    {% for category in site.categories %}
+    <li><a name="{{ category | first }}">{{ category | first }}</a>
+      <ul>
+      {% for posts in category %}
+        {% for post in posts %}
+          {% if post.title != nil %}
+            <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+      </ul>
+    </li>
+    {% endfor %}
+```
+
 ### 7.태그
+front-matter
+```
+---
+layout: post
+title: 첫번째
+category: categoryName
+tags: [mark2html, node, markdown]
+comments: true
+---
+```
+
+view 로 노출하기
+```html
+    {% for tag in site.tags %}
+    <li><a name="{{ tag | first }}">{{ tag | first }}</a>
+      <ul>
+      {% for posts in tag %}
+        {% for post in posts %}
+          {% if post.title != nil %}
+            <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+      </ul>
+    </li>
+    {% endfor %}
+```
+
 ### 8.기타
 - google analytics 가능한가?
 - 폰트
@@ -92,6 +149,10 @@ title: About
 줄 넘기기(개행)가 된다.
 HTML에서와 같이 마크다운(Markdown)에서도, 에디터상에서 엔터를 쳐서 줄을 넝겨도 브라우저상에서 표현될 때는 줄이 넘겨지지 않은 상태로 나온다.
 ```
+---
+### 이슈
+소스 경로에 한글을 입력하지마라
+
 ---
 ### References
 1. [난 10년된 워드프레스에서 Jekyll로 마이그레이션](http://ilmol.com/2015/01/워드프레스에서%20Jekyll로%20마이그레이션.html)
