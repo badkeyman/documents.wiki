@@ -39,6 +39,19 @@ redcarpet:
 
 ### 5.페이지네이션
 ### 6.카테고리
+plugin 을 사용하지 않기 때문에 카테고리 이름과 동일한 디렉토리를 생성하여 그 안에 문서가 존재 해야한다.
+- plugin 은 나중에 좋은게 있으면 찾아서 적용해 볼 것 ...
+```shell
+➜  _posts git:(master) ✗ pwd
+/Users/naver/Documents/_github_/badkeyman.github.io/_posts
+➜  _posts git:(master) ✗ ls -al
+total 0
+drwxr-xr-x   3 naver  staff  102  7  9 13:56 .
+drwxr-xr-x  16 naver  staff  544  7  9 13:35 ..
+drwxr-xr-x   3 naver  staff  102  7  9 13:35 category3
+➜  _posts git:(master) ✗
+```
+
 front-matter
 ```
 ---
