@@ -37,8 +37,7 @@ redcarpet:
 - https://help.disqus.com/customer/portal/articles/472138-jekyll-installation-instructions
 
 
-### 5.페이지네이션
-### 6.카테고리
+### 5.카테고리
 plugin 을 사용하지 않기 때문에 카테고리 이름과 동일한 디렉토리를 생성하여 그 안에 문서가 존재 해야한다.
 - plugin 은 나중에 좋은게 있으면 찾아서 적용해 볼 것 ...
 ```shell
@@ -81,7 +80,7 @@ variable 에 대한 정확한 문서를 찾을 수 없어서, 스택오버플로
     {% endfor %}
 ```
 
-### 7.태그
+### 6.태그
 front-matter
 ```
 ---
@@ -109,7 +108,7 @@ view 로 노출하기
     </li>
     {% endfor %}
 ```
-
+### 7.페이지네이션
 ### 8.기타
 - google analytics 가능한가?
 - 폰트
