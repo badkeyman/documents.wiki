@@ -140,8 +140,10 @@ title: About
 ---
 ```
 
+### 3.초안 활용하기
+- http://jekyllrb-ko.github.io/docs/drafts/
 
-### 3. markdown syntax
+### 4. markdown syntax
 - https://help.github.com/articles/github-flavored-markdown/
 - https://help.github.com/articles/markdown-basics/
 - http://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/
